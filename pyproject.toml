@@ -1,0 +1,18 @@
+[project]
+name = "titanic"
+version = "0.1.0"
+description = "Kaggle Titanic - Machine Learning from Disaster"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "xgboost>=2.1",
+    "lightgbm>=4.5",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "jupyter>=1.1",
+    "ipykernel>=6.29",
+    "kaggle>=2.0",
+]
